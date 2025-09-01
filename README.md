@@ -8,4 +8,4 @@
 📊 I believe data is my calling — not just a career choice, but a path I’m continuously forging with curiosity and dedication.<br>
 🔍 Always eager to learn, experiment, and grow, enhancing both my technical expertise and myself as “my own evolving model.”<br>
 🌐 Connect with me on [LinkedIn](https://www.linkedin.com/in/sanja-siljanoska/)<br>
-⚡ Fun fact: I am in love with stand-up comedies and enjoying the performances.
+⚡ Fun fact: Comedy shows and stand-up performances are my happy place.
